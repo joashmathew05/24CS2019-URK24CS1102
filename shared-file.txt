@@ -1,3 +1,5 @@
 Project : Online Shopping Application
-Status : Version updated by Developer 1
-Developer : Developer One
+Status : Version updated by Developer 1 and Developer 2
+Developer : Development Team
+
+
